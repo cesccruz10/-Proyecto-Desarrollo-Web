@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+inventario
+*.db
+*.sqlite3
